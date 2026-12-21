@@ -1,0 +1,8 @@
+#scene.p28{width:min(1200px,98vw);height:auto;max-height:none;min-height:0;display:flex;flex-direction:column;align-items:center;gap:6px;overflow:auto;overscroll-behavior:contain;background:#fff8fc;padding:8px;font-size:clamp(13px,3vw,17px)}
+.p28 .p28row{display:flex;flex:none;flex-wrap:wrap;justify-content:center;gap:6px;width:100%}
+.p28 .p28row button{padding:7px 10px;min-height:36px;border-radius:12px;font-size:inherit}
+.p28 .p28row .p28swatch{min-width:30px;min-height:30px;padding:0;aspect-ratio:1;border:2px solid #554064;box-shadow:none}
+.p28 .p28swatch[aria-pressed="true"]{outline:2px solid #281545;outline-offset:2px}
+.p28 .p28frame{width:100%;flex:1 0 240px;min-height:240px;display:grid;place-items:center}
+.p28 .p28frame canvas{width:min(100%,850px,96.296svh);height:auto;aspect-ratio:40 / 27;touch-action:none;background:white;border-radius:10px;border:2px solid #ceafd9}
+.p28 small{flex:none;font-size:14px;color:#4f355d}
