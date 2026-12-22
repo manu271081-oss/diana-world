@@ -1,9 +1,9 @@
-/* Diana World 3.0 — offline pack, revision 7.
+/* Diana World 3.0 — offline pack, revision 8.
  * Keep a separate cache for each release to avoid changing assets behind
  * a running service worker. Never delete caches belonging to other apps. */
-const CACHE = 'diana-world-v30-r7';
+const CACHE = 'diana-world-v30-r8';
 const PREFIX = 'diana-world-';
-const REV = '30r7';
+const REV = '30r8';
 const ROOT = new URL('./', self.registration.scope);
 const MAIN = new URL('index.html', ROOT).href;
 const CORE = [

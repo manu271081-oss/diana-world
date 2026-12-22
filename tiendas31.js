@@ -76,31 +76,34 @@
  window.dwShops31=function(back,category){
    let current=Math.max(0,groups.findIndex(g=>g[1].includes(category))),status='',pending=null;
    if(typeof back!=='function')back=()=>closePanel();
-   function render(){
+   function render(resetScroll=false){
+     const previousScene=$('scene');
+     const previousScroll=!resetScroll&&previousScene.classList.contains('shop31Scene')?previousScene.scrollTop:0;
      show('🛍️ Tiendas de Diana','','Elige algo nuevo con tus monedas del juego.',[]);
-     const sc=$('scene');sc.className='dwEnglish';sc.scrollTop=0;
+     const sc=$('scene');sc.className='dwEnglish shop31Scene';
      const root=make('div','','dwe shop31');sc.append(root);
      root.append(make('h3','🪙 '+S.coins+' monedas'));
      const nav=make('div','','dweRow');root.append(nav);
-     groups.forEach(([label],i)=>{const b=button(nav,label,()=>{current=i;pending=null;status='';render()});b.setAttribute('aria-pressed',String(i===current));if(i===current)b.className='dwePrimary'});
+     groups.forEach(([label],i)=>{const b=button(nav,label,()=>{current=i;pending=null;status='';render(true)});b.setAttribute('aria-pressed',String(i===current));if(i===current)b.className='dwePrimary'});
      const note=make('p',status||'Las prendas de siempre siguen en tu vestidor.','dweFeedback');note.setAttribute('role','status');root.append(note);
      const items=make('div','','dweGrid');root.append(items);
      for(const x of inventory.filter(x=>groups[current][1].includes(x.kind)&&(!groups[current][2]||groups[current][2](x)))){
        const card=make('div','','dweFace');items.append(card);
        if(x.kind==='costume'&&window.dwPreviewCostume35){const cv=document.createElement('canvas');cv.width=220;cv.height=300;cv.style.cssText='width:min(100%,140px);height:auto;max-height:160px;object-fit:contain;background:#fff2fb;border-radius:12px;margin:auto';cv.setAttribute('aria-label','Vista de '+x.name);card.append(cv);window.dwPreviewCostume35(cv.getContext('2d'),x.slot);}
        else{const cv=document.createElement('canvas');cv.width=220;cv.height=300;cv.style.cssText='width:min(100%,108px);height:auto;max-height:132px;object-fit:contain;background:#fff2fb;border-radius:12px;margin:auto';cv.setAttribute('aria-label','Vista de '+x.name);card.append(cv);previewClothing(cv.getContext('2d'),x)}
-       card.append(make('strong',x.name));
+       const nameBox=make('div','','shop31Name');const [name,...subtitle]=x.name.split(' · ');nameBox.append(make('strong',name));if(subtitle.length)nameBox.append(make('small',subtitle.join(' · ')));card.append(nameBox);
        const swatch=make('span','','shop31Swatch');swatch.style.cssText='display:block;width:52px;height:7px;border-radius:20px;margin:auto;background:'+x.color;swatch.setAttribute('aria-hidden','true');card.append(swatch);
        if(has(x.id)){card.append(make('small','✓ En tu vestidor'));if(x.kind==='costume')button(card,'🎭 Ponérmelo',()=>{S.costume23=x.slot;save();costumes23()});continue;}
        if(pending===x.id){
-         button(card,'Gastar '+x.price+' 🪙',()=>{status=buy(x);pending=null;render()});
+         button(card,'Gastar '+x.price+' 🪙',()=>{status=buy(x);pending=null;render();toast(status)});
          button(card,'Volver',()=>{status='';pending=null;render()});
        }else{
-         const b=button(card,'🪙 '+x.price+' · Comprar',()=>{pending=x.id;status='';render()});b.setAttribute('aria-label','Comprar '+x.name+' por '+x.price+' monedas');
+         const b=button(card,'🪙 '+x.price+' · Comprar',()=>{pending=x.id;status='';render()});b.classList.add('shop31Buy');b.setAttribute('aria-label','Comprar '+x.name+' por '+x.price+' monedas');
        }
      }
      button($('actions'),'👗 Ir a mi vestidor',()=>wardrobe());if(groups[current][1].includes('costume'))button($('actions'),'🎭 Mis disfraces',()=>costumes23());button($('actions'),'↩ Volver',back);
+     sc.scrollTop=previousScroll;
    }
-   render();
+   render(true);
  };
 })();
