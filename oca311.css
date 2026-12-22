@@ -1,0 +1,56 @@
+#scene.oca311Scene{display:block;width:min(1140px,97vw);max-height:none;min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:#fff9fc;font:600 clamp(14px,2vw,18px)/1.35 system-ui;color:#54376b;padding:clamp(7px,1.5vw,16px)}
+.oca311{width:100%;min-width:0;display:grid;gap:12px}
+.oca311 h3,.oca311 p{margin:0;overflow-wrap:anywhere}
+.oca311 button{min-height:48px;min-width:44px;max-width:100%;padding:8px 12px;font-size:clamp(14px,2vw,19px);white-space:normal;overflow-wrap:anywhere;touch-action:manipulation}
+.oca311 button:disabled{opacity:.55;cursor:default}
+.oca311Setup{max-width:630px;margin:0 auto;text-align:center;padding:clamp(8px,2vw,20px)}
+.oca311Choice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.oca311Choice button{min-height:82px;display:grid;justify-items:center;align-content:center;background:#f6e1ff;gap:5px}
+.oca311Choice strong{font-size:clamp(23px,5vw,35px)}
+.oca311Choice small{font-size:13px;font-weight:600;line-height:1.25;color:#634d72}
+.oca311Game{grid-template-columns:minmax(0,1fr);align-items:start;gap:12px}
+.oca311Side{min-width:0;display:grid;gap:8px;text-align:center;align-content:start}
+.oca311Main{min-width:0;display:grid;gap:7px}
+.oca311Turn{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px;border-radius:15px;background:#fce5a2;font-weight:850;font-size:clamp(16px,2.7vw,21px)}
+.oca311Dice{font-size:clamp(30px,7vw,55px);line-height:1.1;min-height:45px;padding:4px;background:white;border-radius:16px;border:2px solid #e6d9f3;display:grid;place-items:center}
+.oca311Dice.oca311Rolling{animation:oca311Roll .32s ease-in-out}
+@keyframes oca311Roll{50%{transform:rotate(-8deg) scale(1.05)}}
+.oca311 .oca311RollBtn{background:#7551a0;color:white;box-shadow:0 4px 0 #49306b;font-weight:850;min-height:54px}
+.oca311Status{padding:9px;border-radius:13px;background:#fff4d7;min-height:3em;font-size:clamp(14px,2vw,18px)}
+.oca311PlayerList{display:grid;grid-template-columns:minmax(0,1fr);gap:5px}
+.oca311Player{display:flex;align-items:center;gap:6px;padding:5px 8px;min-width:0;background:#f0e5f8;border-radius:12px;text-align:left;font-size:13px}
+.oca311Player[aria-current="true"]{outline:2px solid #7551a0;background:#f8edff}
+.oca311Player span:last-child{min-width:0;overflow-wrap:anywhere}
+.oca311Token{display:inline-grid;place-items:center;width:16px;height:16px;flex-shrink:0;border:1.4px solid white;box-shadow:0 1px 3px #44204766;border-radius:50%;font:900 10px/1 system-ui;color:#fff;background:var(--token,#a72e91)}
+.oca311TokenBig{width:29px;height:29px;font-size:16px;border-width:2px}
+.oca311Start{padding:7px 8px;border-radius:12px;background:#e8f4d4;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;font-weight:850}
+.oca311StartTokens{display:flex;gap:4px;align-items:center;min-height:16px}
+.oca311Board{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-auto-rows:clamp(32px,6.7vh,54px);gap:3px;padding:5px;border:3px solid #dcbcf0;border-radius:16px;background:#edddf6;width:100%;min-width:0;max-width:760px;margin:auto}
+.oca311Cell{position:relative;min-width:0;min-height:0;overflow:hidden;border:1px solid #fff9;border-radius:8px;background:var(--cell,#fff6c8);display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-column:var(--c9);grid-row:var(--r9);align-items:start;justify-items:center;padding:1px 2px;color:#513969}
+.oca311Cell.oca311Special{border:2px solid #fff}
+.oca311Cell.oca311Goal{box-shadow:inset 0 0 0 2px #be8d24;background:#ffe5a0}
+.oca311Cell.oca311Here{outline:2px solid #69429d;outline-offset:-2px}
+.oca311Cell .oca311Number{justify-self:start;font-size:clamp(9px,1.35vw,15px);line-height:1.15;font-weight:900}
+.oca311Cell .oca311Icon{font-size:clamp(13px,3.3vmin,25px);line-height:1;align-self:center}
+.oca311Cell .oca311Chips{position:absolute;right:2px;bottom:2px;display:flex;flex-wrap:wrap;justify-content:flex-end;align-content:flex-end;max-width:100%;gap:1px;pointer-events:none}
+.oca311Cell .oca311Token{width:clamp(11px,1.8vmin,19px);height:clamp(11px,1.8vmin,19px);font-size:clamp(8px,1.3vmin,12px);border-width:1px}
+.oca311Cell::after{content:attr(data-turn9);font-size:clamp(9px,1.5vw,13px);line-height:1;position:absolute;right:2px;top:2px;color:#8057a2;font-weight:900}
+.oca311Legend{font-size:12px;line-height:1.35;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 9px;color:#604775;padding:4px}
+.oca311Rules{text-align:left;font-size:13px;padding:7px 9px;border-radius:14px;background:#faedff;overflow-wrap:anywhere}
+.oca311Rules summary{font-weight:850;cursor:pointer;min-height:36px;padding:7px 0}
+.oca311Rules ul{margin:3px 0 7px;padding-left:22px}
+.oca311Rules li{margin:5px 0}
+.oca311Win{font-size:clamp(18px,3vw,26px);font-weight:850;color:#276b47;background:#d9f2da;border-radius:15px;padding:10px}
+@media(min-width:650px) and (orientation:landscape){
+ .oca311Game{grid-template-columns:minmax(0,1.7fr) minmax(190px,.9fr)}
+ .oca311Main{grid-column:1;grid-row:1}
+ .oca311Side{grid-column:2;grid-row:1}
+ .oca311Board{grid-auto-rows:clamp(29px,6.3vh,54px)}
+}
+@media(max-width:649px) and (orientation:portrait){
+ .oca311Board{grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:clamp(36px,6vh,53px);gap:2px;padding:3px}
+ .oca311Cell{grid-column:var(--c7);grid-row:var(--r7)}.oca311Cell::after{content:attr(data-turn7)}
+ .oca311PlayerList{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .oca311Choice{gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.oca311Dice.oca311Rolling{animation:none}}

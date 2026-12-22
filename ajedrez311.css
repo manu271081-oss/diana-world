@@ -1,0 +1,44 @@
+/* Ajedrez de Diana: board scales independently of the 80px scene default. */
+#scene.chess311Scene{display:block;width:min(940px,96vw);max-height:none;min-height:0;flex:1;overflow-x:hidden;overflow-y:auto;background:#fff9fc;border:5px solid white;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch;font:600 16px/1.35 system-ui;color:#543767}
+.chess311Scene .chess311{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:12px;width:100%;min-width:0;padding:clamp(6px,1.8vw,16px);text-align:center;overflow-wrap:anywhere}
+.chess311Scene .chess311 *{box-sizing:border-box;min-width:0}
+.chess311Scene .chess311 h3,.chess311Scene .chess311 p{margin:0;line-height:1.35;white-space:normal}
+.chess311Scene .chess311 h3{font-size:clamp(18px,2.4vw,25px)}
+.chess311Scene .chess311 p{font-size:clamp(14px,1.9vw,18px)}
+.chess311Scene .chess311 .ch311Button{min-height:44px;max-width:100%;font:700 clamp(14px,1.7vw,17px)/1.3 system-ui;white-space:normal;overflow-wrap:anywhere;padding:8px 11px;touch-action:manipulation}
+.chess311Scene .chess311 .ch311Primary{background:#64428b;color:white;box-shadow:0 3px 0 #392258}
+.chess311Scene .chess311 .ch311Buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center}
+.chess311Scene .chess311 button:focus-visible{outline:3px solid #e29a29;outline-offset:-3px}
+.chess311Scene .chess311 .ch311Mode{display:grid;gap:8px;justify-items:stretch;width:min(500px,100%);margin:0 auto}
+.chess311Scene .chess311 .ch311Status{background:#e8dafa;color:#4f316c;border-radius:12px;padding:9px;font:800 clamp(16px,2vw,20px)/1.3 system-ui;min-height:44px;display:grid;place-items:center}
+.chess311Scene .chess311 .ch311Status.ch311Check{background:#ffe0dc;color:#833630}
+.chess311Scene .chess311 .ch311Status.ch311Win{background:#dbf4df;color:#345a3b}
+.chess311Scene .chess311 .ch311Layout{width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+.chess311Scene .chess311 .ch311Board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));width:min(100%,480px);width:min(100%,480px,max(260px,calc(100dvh - 180px)));aspect-ratio:1;min-width:0;max-width:100%;margin:0 auto;border:3px solid #674b83;border-radius:9px;overflow:hidden;padding:0;gap:0;touch-action:manipulation}
+.chess311Scene .chess311 .ch311Square{border:0;border-radius:0;padding:0!important;margin:0!important;box-shadow:none;width:100%;height:100%;aspect-ratio:1;min-width:0;min-height:0;max-width:none;display:grid;place-items:center;position:relative;cursor:pointer;line-height:1;touch-action:manipulation;isolation:isolate}
+.chess311Scene .chess311 .ch311Light{background:#f9e9c9}
+.chess311Scene .chess311 .ch311Dark{background:#b4a1cf}
+.chess311Scene .chess311 .ch311Selected{background:#ffdf83!important;box-shadow:inset 0 0 0 3px #be7719}
+.chess311Scene .chess311 .ch311Last{box-shadow:inset 0 0 0 3px #8e68b0}
+.chess311Scene .chess311 .ch311Legal:after{content:'';position:absolute;width:25%;aspect-ratio:1;background:#237653b0;border-radius:50%;pointer-events:none;z-index:2}
+.chess311Scene .chess311 .ch311Legal.ch311Occupied:after{width:88%;height:88%;background:transparent;border:4px solid #237653b0}
+.chess311Scene .chess311 .ch311Checked{background:#ffb1b1!important;box-shadow:inset 0 0 0 3px #a54040}
+.chess311Scene .chess311 .ch311Piece{font-family:"Georgia","Times New Roman","DejaVu Sans","Apple Symbols",serif;font-size:clamp(24px,6.1vw,48px);font-size:min(clamp(24px,6.1vw,48px),max(25px,calc((100dvh - 190px) / 9)));line-height:1;pointer-events:none;position:relative;z-index:1}
+.chess311Scene .chess311 .ch311White{color:#fff8e6;text-shadow:-1px -1px 0 #3c2b43,1px -1px 0 #3c2b43,-1px 1px 0 #3c2b43,1px 1px 0 #3c2b43,0 2px 2px #3c2b4350}
+.chess311Scene .chess311 .ch311Black{color:#30253c;text-shadow:0 1px 0 #fff8df55}
+.chess311Scene .chess311 .ch311Coord{position:absolute;font:bold clamp(8px,1.5vw,11px)/1 system-ui;color:#523860;pointer-events:none;z-index:3}
+.chess311Scene .chess311 .ch311File{bottom:2px;right:2px}
+.chess311Scene .chess311 .ch311Rank{top:2px;left:2px}
+.chess311Scene .chess311 .ch311Aside{display:grid;align-content:start;gap:10px;text-align:center}
+.chess311Scene .chess311 .ch311Hint{padding:10px;background:#f6eddc;border-radius:12px;line-height:1.4;min-height:44px;display:grid;place-items:center}
+.chess311Scene .chess311 .ch311Rules{font:500 14px/1.45 system-ui;text-align:left;background:#f6efff;border:1px solid #d5c4e7;border-radius:12px;padding:10px;display:grid;gap:8px}
+.chess311Scene .chess311 .ch311Rules ul{margin:0;padding-left:22px}
+.chess311Scene .chess311 .ch311Rules li{margin:5px 0}
+.chess311Scene .chess311 .ch311Rules a{color:#62408a;text-decoration:underline}
+.chess311Scene .chess311 .ch311Prompt{padding:10px;background:#fff0d6;border:2px solid #e8ca85;border-radius:12px;display:grid;gap:8px}
+.chess311Scene .chess311 .ch311Promotion{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.chess311Scene .chess311 .ch311Promotion button{padding:8px 5px}
+.chess311Scene .chess311 .ch311Promotion .ch311PromSymbol{display:block;font:36px/1 Georgia,serif;color:#34213d}
+.chess311Scene .chess311 .ch311History{font:500 13px/1.4 system-ui;color:#6b5777;white-space:normal;overflow-wrap:anywhere}
+@media(min-width:660px) and (orientation:landscape){.chess311Scene .chess311 .ch311Layout{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}}
+@media(max-width:370px){.chess311Scene .chess311 .ch311Piece{font-size:clamp(20px,7vw,30px)}}
