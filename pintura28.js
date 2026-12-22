@@ -21,7 +21,8 @@ function dwPaint28(){
   button(pane,'🖍️ Hoja en blanco',()=>open('Hoja en blanco'));button(pane,'🌳 Al aire libre',()=>open('Al aire libre',arena));
   button(pane,'🖼️ Colorear dibujos',drawings);
   try{if(localStorage.getItem(key))button(pane,'📂 Abrir último dibujo',restore)}catch{}
-  button(pane,'🎂 Pastelería de Diana',()=>typeof dwCake28==='function'?dwCake28(menu):toast('La pastelería aún no está disponible.'));
+  button(pane,'🧩 Mosaico de colores',()=>mosaic23());
+  button($actions,'↩ Feria',()=>typeof fair==='function'?fair():closePanel());
  }
  function drawings(){const root=begin('🖼️ Colorear dibujos','Elige un dibujo y ponle tus colores.');const list=row(root);for(const [n,p] of Object.entries(paths))button(list,n,()=>open(n,p));button($actions,'↩ Taller',menu)}
  function announce(t){status.textContent=t}

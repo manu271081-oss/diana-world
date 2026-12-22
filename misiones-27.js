@@ -61,8 +61,10 @@ function dwMission27(returnToEnglish){
     const back=review?home:()=>levels(g0);
     function finish(){
       const stars=(clean===list.length?3:clean>=Math.ceil(list.length/2)?2:1);
-      if(!review){const id=doneId(g0,level);st.done[id]=Math.max(st.done[id]||0,stars);save()}
+      let firstClear=false;
+      if(!review){const id=doneId(g0,level);firstClear=!(st.done[id]>0);st.done[id]=Math.max(st.done[id]||0,stars);save()}
       const root=page(review?'🔄 ¡Repaso terminado!':'⭐ ¡Nivel completado!',clean+' de '+list.length+' misiones sin errores'+((level>=4||review)?' ni pistas':''),back,review?'🌟 Misiones':'↩ Niveles');
+      if(firstClear && typeof reward==='function'){reward('Inglés',8);root.append(el('p','🪙 ¡Has ganado 8 monedas para tus compras!'))}
       root.append(el('h3','⭐'.repeat(stars),'dwe27Badge'));
       if(review){
         root.append(el('p','Las frases que aún cuesten volverán otro día.'));
