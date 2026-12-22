@@ -1,5 +1,16 @@
 # Créditos de las obras de arte
 
+## Museo ampliado: 100 obras y lugares
+
+- [21 nuevas pinturas](CREDITOS_PINTURAS.md)
+- [20 esculturas](CREDITOS_ESCULTURAS.md)
+- [25 monumentos históricos](CREDITOS_MONUMENTOS.md)
+- [20 edificios y obras de arquitectura](CREDITOS_ARQUITECTURA.md)
+
+Las reproducciones y fotografías mantienen la licencia identificada en cada ficha. Las fotografías con licencia CC BY-SA, incluidas sus versiones redimensionadas y comprimidas, mantienen la misma licencia.
+
+## Colección inicial de 14 cuadros
+
 Diana World incorpora reproducciones de obras bidimensionales en dominio público. Las fichas de Wikimedia Commons identifican la licencia como Public domain (Public Domain Mark 1.0). Reproducciones comprimidas a JPEG (máximo 900 píxeles por lado), sin recorte adicional ni cambios de color; cada ficha enlaza la fuente original.
 
 - **La Gioconda (Mona Lisa)** — Leonardo da Vinci, c. 1503–1506. Museo del Louvre · París, Francia. [Reproducción y licencia](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg).

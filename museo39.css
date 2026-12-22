@@ -33,3 +33,20 @@
 .m39Wrong{background:#ffe5c7!important;color:#774819!important}
 @media(min-width:660px){.m39Grid{grid-template-columns:repeat(3,minmax(0,1fr))}.m39Detail{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
 @media(max-width:350px){.m39Grid{grid-template-columns:minmax(0,1fr)}}
+/* Expanded museum: paginated rooms, search, collection passport and artist facts. */
+.m310Passport{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 14px;background:#efe5ff;padding:11px;border-radius:16px;font-size:clamp(15px,2vw,19px)}
+.m310Passport progress{width:min(260px,90%);height:14px;accent-color:#7951a0}
+.m310Rooms{background:#e8d9f6;padding:8px;border-radius:16px}
+.m310Rooms button{flex:1 1 124px}
+.m310Sub button{flex:1 1 130px}
+.m310Search{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.m310Search input{min-width:0;flex:1 1 200px;max-width:100%;min-height:44px;padding:10px 12px;border:2px solid #d6bddf;border-radius:12px;background:white;color:#533c65;font:500 16px system-ui}
+.m310Search input:focus{outline:2px solid #744ca1}
+.m310Result{color:#70547a;font-weight:700}
+.m39Grid .m39Card{grid-template-rows:auto 1fr auto auto}
+.m310Badge{display:inline-block;background:#fff9e6;border-radius:10px;padding:4px 8px;font-size:12px;line-height:1.2;color:#684e75}
+.m310Fact{padding:10px;border-radius:13px;background:#f0e2fc;color:#60437d;display:grid;gap:4px}
+.m310Fact strong{font-size:clamp(16px,2vw,20px)}
+.m310Page{background:#f5ebfa;border-radius:15px;padding:6px;min-height:52px}
+.m310Page button:disabled{opacity:.5}
+.m39DetailText details a{display:block;min-height:44px;padding:8px 0}
