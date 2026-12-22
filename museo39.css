@@ -1,0 +1,35 @@
+/* Museo de Diana: text and artwork scale separately from the scenery. */
+#scene.museum39Scene{display:block;width:min(940px,96vw);max-height:none;min-height:0;flex:1;overflow-x:hidden;overflow-y:auto;background:#fff9f2;border:5px solid white;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch;font:600 16px/1.35 system-ui;color:#553b65}
+.museum39Scene .museum39{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;min-width:0;width:100%;padding:clamp(8px,2vw,18px);gap:12px;text-align:center;overflow-wrap:anywhere}
+.museum39Scene .museum39 *{min-width:0}
+.museum39Scene .museum39 h3,.museum39Scene .museum39 p{margin:0;white-space:normal}
+.museum39Scene .museum39 h3{font-size:clamp(18px,2.4vw,25px);line-height:1.2}
+.museum39Scene .museum39 p{font-size:clamp(15px,1.9vw,19px);line-height:1.5}
+.museum39Scene .museum39 button{min-height:44px;max-width:100%;font:700 clamp(14px,1.7vw,17px)/1.3 system-ui;white-space:normal;overflow-wrap:anywhere;padding:9px 10px;touch-action:pan-y}
+.museum39Scene .museum39 button:focus-visible{outline:3px solid #6f4f93;outline-offset:3px}
+.museum39Scene .museum39 .m39Primary{background:#633e87;color:white;box-shadow:0 3px 0 #392258}
+.m39Nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px}
+.m39Grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%}
+.m39Grid .m39Card{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;align-content:start;justify-items:center;gap:5px;width:100%;padding:10px!important;border-radius:15px;background:#f8e9dc;box-shadow:0 3px 0 #d9bfae}
+.m39Card img{width:100%;height:clamp(100px,22vh,170px);object-fit:contain;display:block;border:4px solid #ad8b59;background:#fffcf5;border-radius:7px;box-shadow:0 1px 4px #73583266}
+.m39Card strong{font:800 clamp(16px,2vw,20px)/1.2 system-ui}
+.museum39 small{display:block;font:600 clamp(12px,1.5vw,14px)/1.35 system-ui;color:#6b5777;white-space:normal}
+.m39Detail{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:14px}
+.m39Detail .m39BigFrame{display:grid;align-content:center;justify-items:center;gap:7px;background:#f8eee0;border-radius:14px;padding:8px}
+.m39BigFrame img,.m39Zoom img,.m39QuizImg{display:block;max-width:100%;width:100%;height:clamp(190px,42vh,420px);object-fit:contain}
+.m39Zoom img{height:clamp(240px,66vh,640px)}
+.m39QuizImg{height:clamp(140px,30vh,300px)}
+.m39DetailText{display:grid;gap:10px;text-align:left;background:#fffaf4;border:2px solid #e8d5bc;border-radius:14px;padding:12px}
+.m39DetailText .m39Artist{font-size:clamp(17px,2vw,22px);font-weight:800;color:#67408a}
+.m39DetailText .m39Look{padding:10px;border-radius:12px;background:#e8f4e1;color:#34533b;font-weight:700}
+.m39DetailText details{font:500 13px/1.5 system-ui;color:#674f74}
+.m39DetailText details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+.m39DetailText details a{color:#603c85;word-break:break-word}
+.m39Progress{font:800 17px/1.4 system-ui;color:#5e4378}
+.m39Answers{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+.m39Answers button{min-height:50px}
+.m39Feedback{font-weight:750;color:#5b3b76;min-height:26px}
+.m39Good{background:#d6f1da!important;color:#305c38!important}
+.m39Wrong{background:#ffe5c7!important;color:#774819!important}
+@media(min-width:660px){.m39Grid{grid-template-columns:repeat(3,minmax(0,1fr))}.m39Detail{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media(max-width:350px){.m39Grid{grid-template-columns:minmax(0,1fr)}}

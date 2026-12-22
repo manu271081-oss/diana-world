@@ -1,9 +1,9 @@
-/* Diana World 3.0 — offline pack, revision 8.
+/* Diana World 3.0 — offline pack, revision 9.
  * Keep a separate cache for each release to avoid changing assets behind
  * a running service worker. Never delete caches belonging to other apps. */
-const CACHE = 'diana-world-v30-r8';
+const CACHE = 'diana-world-v30-r9';
 const PREFIX = 'diana-world-';
-const REV = '30r8';
+const REV = '30r9';
 const ROOT = new URL('./', self.registration.scope);
 const MAIN = new URL('index.html', ROOT).href;
 const CORE = [
@@ -12,7 +12,7 @@ const CORE = [
   'tartas28.js', 'cuentos28.js', 'chistes29.css', 'chistes29.js',
   'tiendas31.js', 'pizzeria31.js', 'ejercicio31.js',
   'movimiento33.js', 'naturaleza33.js', 'exploracion33.js', 'musica33.js', 'hospital33.js',
-  'feria34.js', 'santa34.js', 'disfraces35.js', 'audio36_1.js', 'audio36_2.js', 'audio36_3.js', 'audio37_01.js', 'audio37_02.js', 'audio37_03.js', 'audio37_04.js', 'audio37_05.js', 'audio37_06.js', 'audio37_07.js', 'audio37_08.js', 'audio37_09.js', 'biblioteca36.js'
+  'feria34.js', 'santa34.js', 'disfraces35.js', 'audio36_1.js', 'audio36_2.js', 'audio36_3.js', 'audio37_01.js', 'audio37_02.js', 'audio37_03.js', 'audio37_04.js', 'audio37_05.js', 'audio37_06.js', 'audio37_07.js', 'audio37_08.js', 'audio37_09.js', 'biblioteca36.js', 'museo39.css', 'museo39_cuadros_1.js', 'museo39_cuadros_2.js', 'museo39_cuadros_3.js', 'museo39_cuadros_4.js', 'museo39_cuadros_5.js', 'museo39.js'
 ];
 const STATIC = CORE.filter(name => !name.endsWith('.html') && !name.endsWith('.json'));
 const VERSIONED = STATIC.map(name => name + '?rev=' + REV);
